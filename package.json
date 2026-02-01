@@ -1,0 +1,17 @@
+{
+  "name": "kanban-app",
+  "version": "1.0.0",
+  "description": "Kanban Board Application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start:backend": "node backend/server.js",
+    "start:frontend": "npx serve frontend/public -p 5000",
+    "dev": "npm run start:backend"
+  },
+  "keywords": ["kanban", "board"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
